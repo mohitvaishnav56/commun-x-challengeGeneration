@@ -10,7 +10,7 @@ const PORT = process.env.PORT || 8081;
 app.use(cors());
 app.use(express.json());
 
-app.use('/', challengeRoutes);
+app.use('/api/challenges', challengeRoutes);
 
 // Health check
 app.get('/health', (req, res) => {
