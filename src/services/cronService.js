@@ -3,7 +3,7 @@ const { generateChallenge } = require('./llmService');
 
 const initCronJobs = () => {
   // Generates a challenge at 9:00 AM every day
-  cron.schedule('51 17 * * *', async () => {
+  cron.schedule('0 9 * * *', async () => {
     console.log('[cronService] Triggering morning challenge generation...');
     try {
       await generateChallenge();
